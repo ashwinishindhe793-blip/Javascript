@@ -1,0 +1,11 @@
+.sub{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    background-color: rgb(53, 199, 199);
+    font-size: 30px;
+    font-style: initial;
+    
+    margin-top: 20px;
+    text-align: center;
+}

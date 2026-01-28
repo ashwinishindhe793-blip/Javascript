@@ -1,0 +1,26 @@
+.img{
+   width: 100px;
+   height: 100px;
+   background-color: chocolate;
+   border-radius: 50%;
+
+   
+    
+}
+.option{
+    display: flex;
+    background-color: rgb(184, 58, 58);
+    font-size: 30px;
+}
+
+.ted{
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+    align-items: end;
+    margin-left: 1000px;
+    margin-top: 20px;
+}
+.btn{
+    font-size: 30px;
+}

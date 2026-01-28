@@ -1,0 +1,49 @@
+.can{
+    width: 195px;
+    height: 200px;
+    margin-top: 10px;
+    
+    
+}  
+
+
+
+
+
+.box3{
+    height: 31opx;
+    width: 195px;
+    border-color: black;
+    border: 2px;
+    margin-top: 60px;
+    border-radius: 10px;
+    gap: 10px;
+    margin-left: 50px;
+    margin-right: 5px;
+    background-color: brown;
+    
+    
+
+
+}
+.ass{
+    font-size: 25px;
+    font-style: initial;
+    margin: 2px;
+
+}
+.p{
+   font-size: 25px;
+    font-style: initial;
+    margin: 2px; 
+}
+.as{
+    display: flex;
+}
+.we{
+    display: flex;
+    flex-direction: row;
+}
+
+
+    
